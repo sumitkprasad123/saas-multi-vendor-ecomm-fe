@@ -1,0 +1,1 @@
+// Vendor product slice placeholder
